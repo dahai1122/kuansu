@@ -17619,3 +17619,65 @@
    💻 TypeScript | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-05 06:15:24
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 11 個倉庫:
+
+#1 mattpocock /skills
+   🔗 https://github.com/mattpocock/skills
+   📝 Skills for Real Engineers. Straight from my .agents directory.
+   💻 Shell | ⭐ Star
+
+#2 bitcoin /bitcoin
+   🔗 https://github.com/bitcoin/bitcoin
+   📝 Bitcoin Core integration/staging tree
+   💻 C++ | ⭐ Star
+
+#3 thesysdev /openui
+   🔗 https://github.com/thesysdev/openui
+   📝 The Open Standard for Generative UI
+   💻 TypeScript | ⭐ Star
+
+#4 andrewyng /openworker
+   🔗 https://github.com/andrewyng/openworker
+   📝 N/A
+   💻 Python | ⭐ Star
+
+#5 Universidade-Livre /ciencia-da-computacao
+   🔗 https://github.com/Universidade-Livre/ciencia-da-computacao
+   📝 🎓 Um caminho para a educação autodidata em Ciência da Computação!
+   💻 N/A | ⭐ Star
+
+#6 ravindu644 /Droidspaces-OSS
+   🔗 https://github.com/ravindu644/Droidspaces-OSS
+   📝 A lightweight, LXC-like container runtime for Android and Linux. Run full Linux ...
+   💻 Kotlin | ⭐ Star
+
+#7 BitterSecurity /Decepticon
+   🔗 https://github.com/BitterSecurity/Decepticon
+   📝 Autonomous Hacking Agent for Red Team
+   💻 Python | ⭐ Star
+
+#8 Infisical /infisical
+   🔗 https://github.com/Infisical/infisical
+   📝 Infisical is the open-source platform for securing secrets, certificates, access...
+   💻 TypeScript | ⭐ Star
+
+#9 cursor /plugins
+   🔗 https://github.com/cursor/plugins
+   📝 Cursor plugin specification and official plugins
+   💻 TypeScript | ⭐ Star
+
+#10 ChromeDevTools /chrome-devtools-mcp
+   🔗 https://github.com/ChromeDevTools/chrome-devtools-mcp
+   📝 Chrome DevTools for coding agents
+   💻 TypeScript | ⭐ Star
+
+#11 TauricResearch /TradingAgents
+   🔗 https://github.com/TauricResearch/TradingAgents
+   📝 TradingAgents: Towards Agentic Finance Research
+   💻 TypeScript | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
