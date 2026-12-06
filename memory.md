@@ -17681,3 +17681,80 @@
    💻 TypeScript | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-06 05:59:32
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 14 個倉庫:
+
+#1 Infisical /infisical
+   🔗 https://github.com/Infisical/infisical
+   📝 Infisical is the open-source platform for securing secrets, certificates, access...
+   💻 TypeScript | ⭐ Star
+
+#2 jundot /omlx
+   🔗 https://github.com/jundot/omlx
+   📝 LLM inference server with continuous batching & SSD caching for Apple Silicon — ...
+   💻 Python | ⭐ Star
+
+#3 unslothai /unsloth
+   🔗 https://github.com/unslothai/unsloth
+   📝 Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, ...
+   💻 Python | ⭐ Star
+
+#4 mattpocock /skills
+   🔗 https://github.com/mattpocock/skills
+   📝 Skills for Real Engineers. Straight from my .agents directory.
+   💻 Shell | ⭐ Star
+
+#5 bitcoin /bitcoin
+   🔗 https://github.com/bitcoin/bitcoin
+   📝 Bitcoin Core integration/staging tree
+   💻 C++ | ⭐ Star
+
+#6 Niko1221 /Strata
+   🔗 https://github.com/Niko1221/Strata
+   📝 Big AI models on any consumer hardware: one-click install for Windows / Linux / ...
+   💻 C++ | ⭐ Star
+
+#7 ggml-org /llama.cpp
+   🔗 https://github.com/ggml-org/llama.cpp
+   📝 LLM inference in C/C++
+   💻 C++ | ⭐ Star
+
+#8 cursor /plugins
+   🔗 https://github.com/cursor/plugins
+   📝 Cursor plugin specification and official plugins
+   💻 TypeScript | ⭐ Star
+
+#9 thesysdev /openui
+   🔗 https://github.com/thesysdev/openui
+   📝 The Open Standard for Generative UI
+   💻 TypeScript | ⭐ Star
+
+#10 Alishahryar1 /free-claude-code
+   🔗 https://github.com/Alishahryar1/free-claude-code
+   📝 Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harne...
+   💻 Python | ⭐ Star
+
+#11 figma /mcp-server-guide
+   🔗 https://github.com/figma/mcp-server-guide
+   📝 A guide on how to use the Figma MCP server
+   💻 Python | ⭐ Star
+
+#12 ChromeDevTools /chrome-devtools-mcp
+   🔗 https://github.com/ChromeDevTools/chrome-devtools-mcp
+   📝 Chrome DevTools for coding agents
+   💻 TypeScript | ⭐ Star
+
+#13 VoltAgent /awesome-design-md
+   🔗 https://github.com/VoltAgent/awesome-design-md
+   📝 A collection of DESIGN.md files analysis by popular brand design systems. Drop o...
+   💻 N/A | ⭐ Star
+
+#14 ArnasDon /wacrm
+   🔗 https://github.com/ArnasDon/wacrm
+   📝 Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipeline...
+   💻 TypeScript | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
