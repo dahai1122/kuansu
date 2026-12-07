@@ -17758,3 +17758,70 @@
    💻 TypeScript | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-07 06:28:31
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 12 個倉庫:
+
+#1 Niko1221 /Strata
+   🔗 https://github.com/Niko1221/Strata
+   📝 Big AI models on any consumer hardware: one-click install for Windows / Linux / ...
+   💻 C++ | ⭐ Star
+
+#2 bitcoin /bitcoin
+   🔗 https://github.com/bitcoin/bitcoin
+   📝 Bitcoin Core integration/staging tree
+   💻 C++ | ⭐ Star
+
+#3 andrewyng /openworker
+   🔗 https://github.com/andrewyng/openworker
+   📝 N/A
+   💻 Python | ⭐ Star
+
+#4 jundot /omlx
+   🔗 https://github.com/jundot/omlx
+   📝 LLM inference server with continuous batching & SSD caching for Apple Silicon — ...
+   💻 Python | ⭐ Star
+
+#5 jesdga95 /basalt
+   🔗 https://github.com/jesdga95/basalt
+   📝 Local inference engine optimized for NVIDIA Blackwell
+   💻 C++ | ⭐ Star
+
+#6 Infisical /infisical
+   🔗 https://github.com/Infisical/infisical
+   📝 Infisical is the open-source platform for securing secrets, certificates, access...
+   💻 TypeScript | ⭐ Star
+
+#7 ChromeDevTools /chrome-devtools-mcp
+   🔗 https://github.com/ChromeDevTools/chrome-devtools-mcp
+   📝 Chrome DevTools for coding agents
+   💻 TypeScript | ⭐ Star
+
+#8 RinDig /icm-architect
+   🔗 https://github.com/RinDig/icm-architect
+   📝 Agent skill: design any process, idea, or problem into an ICM workspace (folder ...
+   💻 Python | ⭐ Star
+
+#9 unslothai /unsloth
+   🔗 https://github.com/unslothai/unsloth
+   📝 Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, ...
+   💻 Python | ⭐ Star
+
+#10 thesysdev /openui
+   🔗 https://github.com/thesysdev/openui
+   📝 The Open Standard for Generative UI
+   💻 TypeScript | ⭐ Star
+
+#11 ArnasDon /wacrm
+   🔗 https://github.com/ArnasDon/wacrm
+   📝 Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipeline...
+   💻 TypeScript | ⭐ Star
+
+#12 BitterSecurity /Decepticon
+   🔗 https://github.com/BitterSecurity/Decepticon
+   📝 Autonomous Hacking Agent for Red Team
+   💻 Python | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
