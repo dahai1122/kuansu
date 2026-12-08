@@ -17825,3 +17825,90 @@
    💻 Python | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-08 09:58:13
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 16 個倉庫:
+
+#1 RinDig /icm-architect
+   🔗 https://github.com/RinDig/icm-architect
+   📝 Agent skill: design any process, idea, or problem into an ICM workspace (folder ...
+   💻 Python | ⭐ Star
+
+#2 Niko1221 /Strata
+   🔗 https://github.com/Niko1221/Strata
+   📝 Big AI models on any consumer hardware: one-click install for Windows / Linux / ...
+   💻 C++ | ⭐ Star
+
+#3 bitcoin /bitcoin
+   🔗 https://github.com/bitcoin/bitcoin
+   📝 Bitcoin Core integration/staging tree
+   💻 C++ | ⭐ Star
+
+#4 thesysdev /openui
+   🔗 https://github.com/thesysdev/openui
+   📝 The Open Standard for Generative UI
+   💻 TypeScript | ⭐ Star
+
+#5 Infisical /infisical
+   🔗 https://github.com/Infisical/infisical
+   📝 Infisical is the open-source platform for securing secrets, certificates, access...
+   💻 TypeScript | ⭐ Star
+
+#6 jesdga95 /basalt
+   🔗 https://github.com/jesdga95/basalt
+   📝 Local inference engine optimized for NVIDIA Blackwell
+   💻 C++ | ⭐ Star
+
+#7 magnitudedev /magnitude
+   🔗 https://github.com/magnitudedev/magnitude
+   📝 Open source inference engine that spreads models across your GPU, RAM, and SSD s...
+   💻 Rust | ⭐ Star
+
+#8 unslothai /unsloth
+   🔗 https://github.com/unslothai/unsloth
+   📝 Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, ...
+   💻 Python | ⭐ Star
+
+#9 jundot /omlx
+   🔗 https://github.com/jundot/omlx
+   📝 LLM inference server with continuous batching & SSD caching for Apple Silicon — ...
+   💻 Python | ⭐ Star
+
+#10 lukasz-madon /awesome-remote-job
+   🔗 https://github.com/lukasz-madon/awesome-remote-job
+   📝 A curated list of awesome remote jobs and resources. Inspired byhttps://github.c...
+   💻 N/A | ⭐ Star
+
+#11 flectar /mail
+   🔗 https://github.com/flectar/mail
+   📝 Built from the ground up for speed. Flectar Mail delivers native performance, in...
+   💻 Rust | ⭐ Star
+
+#12 jackwener /OpenCLI
+   🔗 https://github.com/jackwener/OpenCLI
+   📝 Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude...
+   💻 JavaScript | ⭐ Star
+
+#13 ChromeDevTools /chrome-devtools-mcp
+   🔗 https://github.com/ChromeDevTools/chrome-devtools-mcp
+   📝 Chrome DevTools for coding agents
+   💻 TypeScript | ⭐ Star
+
+#14 avelino /awesome-go
+   🔗 https://github.com/avelino/awesome-go
+   📝 A curated list of awesome Go frameworks, libraries and software
+   💻 Go | ⭐ Star
+
+#15 tt-a1i /archify
+   🔗 https://github.com/tt-a1i/archify
+   📝 Turn any idea, plan, or codebase into an interactive diagram or one-page answer:...
+   💻 JavaScript | ⭐ Star
+
+#16 BitterSecurity /Decepticon
+   🔗 https://github.com/BitterSecurity/Decepticon
+   📝 Autonomous Hacking Agent for Red Team
+   💻 Python | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
