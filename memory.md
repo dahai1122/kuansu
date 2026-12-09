@@ -17912,3 +17912,115 @@
    💻 Python | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-09 09:54:10
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 21 個倉庫:
+
+#1 ChromeDevTools /chrome-devtools-mcp
+   🔗 https://github.com/ChromeDevTools/chrome-devtools-mcp
+   📝 Chrome DevTools for coding agents
+   💻 TypeScript | ⭐ Star
+
+#2 helm /helm
+   🔗 https://github.com/helm/helm
+   📝 The Kubernetes Package Manager
+   💻 Go | ⭐ Star
+
+#3 RinDig /icm-architect
+   🔗 https://github.com/RinDig/icm-architect
+   📝 Agent skill: design any process, idea, or problem into an ICM workspace (folder ...
+   💻 Python | ⭐ Star
+
+#4 ruvnet /ruflo
+   🔗 https://github.com/ruvnet/ruflo
+   📝 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate...
+   💻 TypeScript | ⭐ Star
+
+#5 prettier /prettier
+   🔗 https://github.com/prettier/prettier
+   📝 Prettier is an opinionated code formatter.
+   💻 JavaScript | ⭐ Star
+
+#6 fluxcd /flux2
+   🔗 https://github.com/fluxcd/flux2
+   📝 Open and extensible continuous delivery solution for Kubernetes. Powered by GitO...
+   💻 Go | ⭐ Star
+
+#7 rohitg00 /ai-engineering-from-scratch
+   🔗 https://github.com/rohitg00/ai-engineering-from-scratch
+   📝 Learn AI Engineering! Learn it. Build it. Ship it for others.
+   💻 Python | ⭐ Star
+
+#8 thesysdev /openui
+   🔗 https://github.com/thesysdev/openui
+   📝 The Open Standard for Generative UI
+   💻 TypeScript | ⭐ Star
+
+#9 elastic /elasticsearch
+   🔗 https://github.com/elastic/elasticsearch
+   📝 Free and Open Source, Distributed, RESTful Search Engine
+   💻 Java | ⭐ Star
+
+#10 nodejs /node
+   🔗 https://github.com/nodejs/node
+   📝 Node.js JavaScript runtime ✨🐢🚀✨
+   💻 JavaScript | ⭐ Star
+
+#11 magnitudedev /magnitude
+   🔗 https://github.com/magnitudedev/magnitude
+   📝 Open source inference engine that spreads models across your GPU, RAM, and SSD s...
+   💻 Rust | ⭐ Star
+
+#12 BitterSecurity /Decepticon
+   🔗 https://github.com/BitterSecurity/Decepticon
+   📝 Autonomous Hacking Agent for Red Team
+   💻 Python | ⭐ Star
+
+#13 unslothai /unsloth
+   🔗 https://github.com/unslothai/unsloth
+   📝 Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, ...
+   💻 Python | ⭐ Star
+
+#14 rancher /rancher
+   🔗 https://github.com/rancher/rancher
+   📝 Complete container management platform
+   💻 Go | ⭐ Star
+
+#15 goharbor /harbor
+   🔗 https://github.com/goharbor/harbor
+   📝 Harbor is a CNCF graduated open-source container registry to manage container im...
+   💻 Go | ⭐ Star
+
+#16 zeux /meshoptimizer
+   🔗 https://github.com/zeux/meshoptimizer
+   📝 Mesh optimization library that makes meshes smaller and faster to render
+   💻 C++ | ⭐ Star
+
+#17 jesdga95 /basalt
+   🔗 https://github.com/jesdga95/basalt
+   📝 Local inference engine optimized for NVIDIA Blackwell
+   💻 C++ | ⭐ Star
+
+#18 prometheus /prometheus
+   🔗 https://github.com/prometheus/prometheus
+   📝 The Prometheus monitoring system and time series database.
+   💻 Go | ⭐ Star
+
+#19 grafana /loki
+   🔗 https://github.com/grafana/loki
+   📝 Like Prometheus, but for logs.
+   💻 Go | ⭐ Star
+
+#20 jackwener /OpenCLI
+   🔗 https://github.com/jackwener/OpenCLI
+   📝 Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude...
+   💻 JavaScript | ⭐ Star
+
+#21 andrewyng /openworker
+   🔗 https://github.com/andrewyng/openworker
+   📝 N/A
+   💻 Python | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
