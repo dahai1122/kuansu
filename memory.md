@@ -18024,3 +18024,70 @@
    💻 Python | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-10 13:12:29
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 12 個倉庫:
+
+#1 langbot-app /LangBot
+   🔗 https://github.com/langbot-app/LangBot
+   📝 Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workfl...
+   💻 Python | ⭐ Star
+
+#2 magnitudedev /magnitude
+   🔗 https://github.com/magnitudedev/magnitude
+   📝 Open source inference engine that spreads models across your GPU, RAM, and SSD s...
+   💻 Rust | ⭐ Star
+
+#3 mksglu /context-mode
+   🔗 https://github.com/mksglu/context-mode
+   📝 Free, local plugin that keeps tool output out of your coding agent's context win...
+   💻 JavaScript | ⭐ Star
+
+#4 forcedotcom /sf-skills
+   🔗 https://github.com/forcedotcom/sf-skills
+   📝 Salesforce's curated collection of agent skills for building applications. Optim...
+   💻 Python | ⭐ Star
+
+#5 NousResearch /hermes-agent
+   🔗 https://github.com/NousResearch/hermes-agent
+   📝 The agent that grows with you
+   💻 Python | ⭐ Star
+
+#6 hindsightai /hindsight
+   🔗 https://github.com/hindsightai/hindsight
+   📝 Hindsight: Agent Memory That Learns
+   💻 Python | ⭐ Star
+
+#7 XiaomingX /ai-money-maker-handbook
+   🔗 https://github.com/XiaomingX/ai-money-maker-handbook
+   📝 ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Si...
+   💻 CSS | ⭐ Star
+
+#8 zed-industries /gpui
+   🔗 https://github.com/zed-industries/gpui
+   📝 A GPU-accelerated, open-source UI framework for Rust that combines immediate and...
+   💻 Rust | ⭐ Star
+
+#9 koala73 /worldmonitor
+   🔗 https://github.com/koala73/worldmonitor
+   📝 Open-source real-time global intelligence dashboard, REST API, and MCP server — ...
+   💻 TypeScript | ⭐ Star
+
+#10 MiniMax-AI /minimax-code
+   🔗 https://github.com/MiniMax-AI/minimax-code
+   📝 MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
+   💻 TypeScript | ⭐ Star
+
+#11 elastic /elasticsearch
+   🔗 https://github.com/elastic/elasticsearch
+   📝 Free and Open Source, Distributed, RESTful Search Engine
+   💻 Java | ⭐ Star
+
+#12 PurpleDoubleD /locally-uncensored
+   🔗 https://github.com/PurpleDoubleD/locally-uncensored
+   📝 The all-in-one local AI studio for your desktop: chat, image and video generatio...
+   💻 TypeScript | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
