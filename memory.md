@@ -18091,3 +18091,85 @@
    💻 TypeScript | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-11 13:51:23
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 15 個倉庫:
+
+#1 mksglu /context-mode
+   🔗 https://github.com/mksglu/context-mode
+   📝 Free, local plugin that keeps tool output out of your coding agent's context win...
+   💻 JavaScript | ⭐ Star
+
+#2 cloudflare /security-audit-skill
+   🔗 https://github.com/cloudflare/security-audit-skill
+   📝 A coding-agent skill for multi-phase security audits with independently verified...
+   💻 JavaScript | ⭐ Star
+
+#3 langbot-app /LangBot
+   🔗 https://github.com/langbot-app/LangBot
+   📝 AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bo...
+   💻 Python | ⭐ Star
+
+#4 koala73 /worldmonitor
+   🔗 https://github.com/koala73/worldmonitor
+   📝 Open-source real-time global intelligence dashboard, REST API, and MCP server — ...
+   💻 TypeScript | ⭐ Star
+
+#5 KKKKhazix /khazix-skills
+   🔗 https://github.com/KKKKhazix/khazix-skills
+   📝 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-f...
+   💻 Python | ⭐ Star
+
+#6 hindsightai /hindsight
+   🔗 https://github.com/hindsightai/hindsight
+   📝 Hindsight: Agent Memory That Learns
+   💻 Python | ⭐ Star
+
+#7 forcedotcom /sf-skills
+   🔗 https://github.com/forcedotcom/sf-skills
+   📝 Salesforce's curated collection of agent skills for building applications. Optim...
+   💻 Python | ⭐ Star
+
+#8 MiniMax-AI /minimax-code
+   🔗 https://github.com/MiniMax-AI/minimax-code
+   📝 MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
+   💻 TypeScript | ⭐ Star
+
+#9 MervinPraison /PraisonAI
+   🔗 https://github.com/MervinPraison/PraisonAI
+   📝 Private AI agents for highly regulated teams, and for anyone who wants AI on the...
+   💻 Python | ⭐ Star
+
+#10 DietrichGebert /ponytail
+   🔗 https://github.com/DietrichGebert/ponytail
+   📝 Makes your AI agent think like the laziest senior dev in the room. The best code...
+   💻 JavaScript | ⭐ Star
+
+#11 weave-os /router
+   🔗 https://github.com/weave-os/router
+   📝 Model router for agentic systems. Routes every prompt to the right model in <50m...
+   💻 Go | ⭐ Star
+
+#12 PathOfBuildingCommunity /PathOfBuilding-PoE2
+   🔗 https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2
+   📝 N/A
+   💻 Lua | ⭐ Star
+
+#13 XiaomingX /ai-money-maker-handbook
+   🔗 https://github.com/XiaomingX/ai-money-maker-handbook
+   📝 ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Si...
+   💻 CSS | ⭐ Star
+
+#14 zed-industries /gpui
+   🔗 https://github.com/zed-industries/gpui
+   📝 A GPU-accelerated, open-source UI framework for Rust that combines immediate and...
+   💻 Rust | ⭐ Star
+
+#15 xtool-org /xtool
+   🔗 https://github.com/xtool-org/xtool
+   📝 Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linu...
+   💻 Swift | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
