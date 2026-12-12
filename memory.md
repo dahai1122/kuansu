@@ -18173,3 +18173,70 @@
    💻 Swift | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-12 13:49:07
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 12 個倉庫:
+
+#1 mksglu /context-mode
+   🔗 https://github.com/mksglu/context-mode
+   📝 Free, local plugin that keeps tool output out of your coding agent's context win...
+   💻 JavaScript | ⭐ Star
+
+#2 zed-industries /gpui
+   🔗 https://github.com/zed-industries/gpui
+   📝 A GPU-accelerated, open-source UI framework for Rust that combines immediate and...
+   💻 Rust | ⭐ Star
+
+#3 langbot-app /LangBot
+   🔗 https://github.com/langbot-app/LangBot
+   📝 AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bo...
+   💻 Python | ⭐ Star
+
+#4 BaaRai /ARTEX
+   🔗 https://github.com/BaaRai/ARTEX
+   📝 ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev...
+   💻 Go | ⭐ Star
+
+#5 PathOfBuildingCommunity /PathOfBuilding-PoE2
+   🔗 https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2
+   📝 N/A
+   💻 Lua | ⭐ Star
+
+#6 cloudflare /security-audit-skill
+   🔗 https://github.com/cloudflare/security-audit-skill
+   📝 A coding-agent skill for multi-phase security audits with independently verified...
+   💻 JavaScript | ⭐ Star
+
+#7 koala73 /worldmonitor
+   🔗 https://github.com/koala73/worldmonitor
+   📝 Open-source real-time global intelligence dashboard, REST API, and MCP server — ...
+   💻 TypeScript | ⭐ Star
+
+#8 CopilotKit /OpenBot
+   🔗 https://github.com/CopilotKit/OpenBot
+   📝 The open, self-hostable alternative to closed AI bots. Production-ready, fully c...
+   💻 TypeScript | ⭐ Star
+
+#9 NousResearch /hermes-agent
+   🔗 https://github.com/NousResearch/hermes-agent
+   📝 The agent that grows with you
+   💻 Python | ⭐ Star
+
+#10 DietrichGebert /ponytail
+   🔗 https://github.com/DietrichGebert/ponytail
+   📝 Makes your AI agent think like the laziest senior dev in the room. The best code...
+   💻 JavaScript | ⭐ Star
+
+#11 weave-os /router
+   🔗 https://github.com/weave-os/router
+   📝 Model router for agentic systems. Routes every prompt to the right model in <50m...
+   💻 Go | ⭐ Star
+
+#12 twobirdsfly /Hentai-Park
+   🔗 https://github.com/twobirdsfly/Hentai-Park
+   📝 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform ad...
+   💻 TypeScript | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
