@@ -18307,3 +18307,75 @@
    💻 Go | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-14 12:39:47
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 13 個倉庫:
+
+#1 heygen-com /hyperframes
+   🔗 https://github.com/heygen-com/hyperframes
+   📝 Open-source AI video editor: edit your own footage, or create and remake any vid...
+   💻 TypeScript | ⭐ Star
+
+#2 mksglu /context-mode
+   🔗 https://github.com/mksglu/context-mode
+   📝 Free, local plugin that keeps tool output out of your coding agent's context win...
+   💻 JavaScript | ⭐ Star
+
+#3 abhinavxd /libredesk
+   🔗 https://github.com/abhinavxd/libredesk
+   📝 Open-source, self-hosted customer support desk in a single binary. A lightweight...
+   💻 Go | ⭐ Star
+
+#4 horizon-rust /horizon
+   🔗 https://github.com/horizon-rust/horizon
+   📝 Minecraft 26.3 rewritten in Rust.
+   💻 Rust | ⭐ Star
+
+#5 openai /skills
+   🔗 https://github.com/openai/skills
+   📝 Skills Catalog for Codex
+   💻 Python | ⭐ Star
+
+#6 Alishahryar1 /free-claude-code
+   🔗 https://github.com/Alishahryar1/free-claude-code
+   📝 Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harne...
+   💻 Python | ⭐ Star
+
+#7 twobirdsfly /Hentai-Park
+   🔗 https://github.com/twobirdsfly/Hentai-Park
+   📝 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform ad...
+   💻 TypeScript | ⭐ Star
+
+#8 AlexsJones /llmfit
+   🔗 https://github.com/AlexsJones/llmfit
+   📝 Hundreds of models & providers. One command to find what runs on your hardware.
+   💻 Rust | ⭐ Star
+
+#9 KeygraphHQ /shannon
+   🔗 https://github.com/KeygraphHQ/shannon
+   📝 Shannon is an AI pentester for web applications and APIs. It analyzes your sourc...
+   💻 TypeScript | ⭐ Star
+
+#10 NousResearch /hermes-agent
+   🔗 https://github.com/NousResearch/hermes-agent
+   📝 The agent that grows with you
+   💻 Python | ⭐ Star
+
+#11 qbittorrent /qBittorrent
+   🔗 https://github.com/qbittorrent/qBittorrent
+   📝 qBittorrent BitTorrent client
+   💻 C++ | ⭐ Star
+
+#12 openai /openai-cookbook
+   🔗 https://github.com/openai/openai-cookbook
+   📝 Examples and guides for using the OpenAI API
+   💻 Jupyter Notebook | ⭐ Star
+
+#13 Genymobile /scrcpy
+   🔗 https://github.com/Genymobile/scrcpy
+   📝 Display and control your Android device
+   💻 C | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
