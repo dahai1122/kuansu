@@ -18441,3 +18441,65 @@
    💻 JavaScript | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-16 11:07:22
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 11 個倉庫:
+
+#1 BitterSecurity /Decepticon
+   🔗 https://github.com/BitterSecurity/Decepticon
+   📝 Autonomous Hacking Agent for Red Team
+   💻 Python | ⭐ Star
+
+#2 heygen-com /hyperframes
+   🔗 https://github.com/heygen-com/hyperframes
+   📝 Open-source AI video editor: edit your own footage, or create and remake any vid...
+   💻 TypeScript | ⭐ Star
+
+#3 NousResearch /hermes-agent
+   🔗 https://github.com/NousResearch/hermes-agent
+   📝 The agent that grows with you
+   💻 Python | ⭐ Star
+
+#4 horizon-rust /horizon
+   🔗 https://github.com/horizon-rust/horizon
+   📝 Minecraft 26.3 rewritten in Rust.
+   💻 Rust | ⭐ Star
+
+#5 twobirdsfly /Hentai-Park
+   🔗 https://github.com/twobirdsfly/Hentai-Park
+   📝 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform ad...
+   💻 TypeScript | ⭐ Star
+
+#6 obra /superpowers
+   🔗 https://github.com/obra/superpowers
+   📝 An agentic skills framework & software development methodology that works.
+   💻 Shell | ⭐ Star
+
+#7 mksglu /context-mode
+   🔗 https://github.com/mksglu/context-mode
+   📝 Free, local plugin that keeps tool output out of your coding agent's context win...
+   💻 JavaScript | ⭐ Star
+
+#8 shiyu-coder /Kronos
+   🔗 https://github.com/shiyu-coder/Kronos
+   📝 Kronos: A Foundation Model for the Language of Financial Markets
+   💻 Python | ⭐ Star
+
+#9 mattpocock /skills
+   🔗 https://github.com/mattpocock/skills
+   📝 Skills for Real Engineers. Straight from my .agents directory.
+   💻 Shell | ⭐ Star
+
+#10 danieldaeschle /rusty-teams
+   🔗 https://github.com/danieldaeschle/rusty-teams
+   📝 A fast, native Microsoft Teams chat client.
+   💻 Rust | ⭐ Star
+
+#11 openai /plugins
+   🔗 https://github.com/openai/plugins
+   📝 OpenAI Plugins
+   💻 JavaScript | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
