@@ -18503,3 +18503,70 @@
    💻 JavaScript | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-17 04:47:39
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 12 個倉庫:
+
+#1 openai /plugins
+   🔗 https://github.com/openai/plugins
+   📝 OpenAI Plugins
+   💻 JavaScript | ⭐ Star
+
+#2 danieldaeschle /rusty-teams
+   🔗 https://github.com/danieldaeschle/rusty-teams
+   📝 A fast, native Microsoft Teams chat client.
+   💻 Rust | ⭐ Star
+
+#3 heygen-com /hyperframes
+   🔗 https://github.com/heygen-com/hyperframes
+   📝 Open-source AI video editor: edit your own footage, or create and remake any vid...
+   💻 TypeScript | ⭐ Star
+
+#4 shanraisshan /claude-code-best-practice
+   🔗 https://github.com/shanraisshan/claude-code-best-practice
+   📝 from vibe coding to agentic engineering - practice makes claude perfect
+   💻 HTML | ⭐ Star
+
+#5 mattpocock /skills
+   🔗 https://github.com/mattpocock/skills
+   📝 Skills for Real Engineers. Straight from my .agents directory.
+   💻 Shell | ⭐ Star
+
+#6 BitterSecurity /Decepticon
+   🔗 https://github.com/BitterSecurity/Decepticon
+   📝 Autonomous Hacking Agent for Red Team
+   💻 Python | ⭐ Star
+
+#7 Zaneris /passenger
+   🔗 https://github.com/Zaneris/passenger
+   📝 An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and ...
+   💻 C# | ⭐ Star
+
+#8 horizon-rust /horizon
+   🔗 https://github.com/horizon-rust/horizon
+   📝 Minecraft 26.3 rewritten in Rust.
+   💻 Rust | ⭐ Star
+
+#9 jamwithai /production-agentic-rag-course
+   🔗 https://github.com/jamwithai/production-agentic-rag-course
+   📝 N/A
+   💻 Python | ⭐ Star
+
+#10 vllm-project /vllm-ascend
+   🔗 https://github.com/vllm-project/vllm-ascend
+   📝 Community maintained hardware plugin for vLLM on Huawei Ascend
+   💻 Python | ⭐ Star
+
+#11 aquasecurity /trivy
+   🔗 https://github.com/aquasecurity/trivy
+   📝 Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes...
+   💻 Go | ⭐ Star
+
+#12 gofiber /fiber
+   🔗 https://github.com/gofiber/fiber
+   📝 ⚡️ Express inspired web framework written in Go
+   💻 Go | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
