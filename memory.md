@@ -18570,3 +18570,65 @@
    💻 Go | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-18 04:05:53
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 11 個倉庫:
+
+#1 openai /plugins
+   🔗 https://github.com/openai/plugins
+   📝 OpenAI Plugins
+   💻 JavaScript | ⭐ Star
+
+#2 mattpocock /skills
+   🔗 https://github.com/mattpocock/skills
+   📝 Skills for Real Engineers. Straight from my .agents directory.
+   💻 Shell | ⭐ Star
+
+#3 shanraisshan /claude-code-best-practice
+   🔗 https://github.com/shanraisshan/claude-code-best-practice
+   📝 from vibe coding to agentic engineering - practice makes claude perfect
+   💻 HTML | ⭐ Star
+
+#4 google-gemini /gemini-skills
+   🔗 https://github.com/google-gemini/gemini-skills
+   📝 Skills for the Gemini API, SDK and model/agent interactions
+   💻 Python | ⭐ Star
+
+#5 danieldaeschle /rusty-teams
+   🔗 https://github.com/danieldaeschle/rusty-teams
+   📝 A fast, native Microsoft Teams chat client.
+   💻 Rust | ⭐ Star
+
+#6 gofiber /fiber
+   🔗 https://github.com/gofiber/fiber
+   📝 ⚡️ Express inspired web framework written in Go
+   💻 Go | ⭐ Star
+
+#7 commaai /openpilot
+   🔗 https://github.com/commaai/openpilot
+   📝 openpilot is an operating system for robotics. Currently, it upgrades the driver...
+   💻 Python | ⭐ Star
+
+#8 aquasecurity /trivy
+   🔗 https://github.com/aquasecurity/trivy
+   📝 Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes...
+   💻 Go | ⭐ Star
+
+#9 Zaneris /passenger
+   🔗 https://github.com/Zaneris/passenger
+   📝 A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back d...
+   💻 C# | ⭐ Star
+
+#10 BitterSecurity /Decepticon
+   🔗 https://github.com/BitterSecurity/Decepticon
+   📝 Autonomous Hacking Agent for Red Team
+   💻 Python | ⭐ Star
+
+#11 obra /superpowers
+   🔗 https://github.com/obra/superpowers
+   📝 An agentic skills framework & software development methodology that works.
+   💻 Shell | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
