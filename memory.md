@@ -18632,3 +18632,75 @@
    💻 Shell | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-19 04:00:04
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 13 個倉庫:
+
+#1 mattpocock /skills
+   🔗 https://github.com/mattpocock/skills
+   📝 Skills for Real Engineers. Straight from my .agents directory.
+   💻 Shell | ⭐ Star
+
+#2 Leonxlnx /cinetic
+   🔗 https://github.com/Leonxlnx/cinetic
+   📝 Cinematic launch films and motion design from code, directed by your coding agen...
+   💻 TypeScript | ⭐ Star
+
+#3 openai /plugins
+   🔗 https://github.com/openai/plugins
+   📝 OpenAI Plugins
+   💻 JavaScript | ⭐ Star
+
+#4 php /php-src
+   🔗 https://github.com/php/php-src
+   📝 The PHP Interpreter
+   💻 C | ⭐ Star
+
+#5 google-gemini /gemini-skills
+   🔗 https://github.com/google-gemini/gemini-skills
+   📝 Skills for the Gemini API, SDK and model/agent interactions
+   💻 Python | ⭐ Star
+
+#6 commaai /openpilot
+   🔗 https://github.com/commaai/openpilot
+   📝 openpilot is an operating system for robotics. Currently, it upgrades the driver...
+   💻 Python | ⭐ Star
+
+#7 shanraisshan /claude-code-best-practice
+   🔗 https://github.com/shanraisshan/claude-code-best-practice
+   📝 from vibe coding to agentic engineering - practice makes claude perfect
+   💻 HTML | ⭐ Star
+
+#8 obra /superpowers
+   🔗 https://github.com/obra/superpowers
+   📝 An agentic skills framework & software development methodology that works.
+   💻 Shell | ⭐ Star
+
+#9 unitycatalog /unitycatalog
+   🔗 https://github.com/unitycatalog/unitycatalog
+   📝 Open, Multi-modal Catalog for Data & AI
+   💻 Java | ⭐ Star
+
+#10 fastrepl /anarlog
+   🔗 https://github.com/fastrepl/anarlog
+   📝 Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite...
+   💻 Rust | ⭐ Star
+
+#11 aquasecurity /trivy
+   🔗 https://github.com/aquasecurity/trivy
+   📝 Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes...
+   💻 Go | ⭐ Star
+
+#12 vllm-project /vllm-ascend
+   🔗 https://github.com/vllm-project/vllm-ascend
+   📝 Community maintained hardware plugin for vLLM on Huawei Ascend
+   💻 Python | ⭐ Star
+
+#13 NVIDIA /physicsnemo
+   🔗 https://github.com/NVIDIA/physicsnemo
+   📝 PhysicsNeMo is an open-source framework for researching, implementing, training,...
+   💻 Python | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
