@@ -18704,3 +18704,80 @@
    💻 Python | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-20 03:49:08
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 14 個倉庫:
+
+#1 google /GNM
+   🔗 https://github.com/google/GNM
+   📝 An open ecosystem of parametric human models and perception stacks, starting wit...
+   💻 Python | ⭐ Star
+
+#2 Leonxlnx /cinetic
+   🔗 https://github.com/Leonxlnx/cinetic
+   📝 Cinematic launch films and motion design from code, directed by your coding agen...
+   💻 TypeScript | ⭐ Star
+
+#3 sickn33 /agentic-awesome-skills
+   🔗 https://github.com/sickn33/agentic-awesome-skills
+   📝 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. A...
+   💻 Python | ⭐ Star
+
+#4 HiveForensics-AI /knolo-core
+   🔗 https://github.com/HiveForensics-AI/knolo-core
+   📝 The open framework AI agents use to share knowledge with one another. Pack knowl...
+   💻 JavaScript | ⭐ Star
+
+#5 mattpocock /skills
+   🔗 https://github.com/mattpocock/skills
+   📝 Skills for Real Engineers. Straight from my .agents directory.
+   💻 Shell | ⭐ Star
+
+#6 commaai /openpilot
+   🔗 https://github.com/commaai/openpilot
+   📝 openpilot is an operating system for robotics. Currently, it upgrades the driver...
+   💻 Python | ⭐ Star
+
+#7 fastrepl /anarlog
+   🔗 https://github.com/fastrepl/anarlog
+   📝 Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite...
+   💻 Rust | ⭐ Star
+
+#8 NVIDIA /physicsnemo
+   🔗 https://github.com/NVIDIA/physicsnemo
+   📝 PhysicsNeMo is an open-source framework for researching, implementing, training,...
+   💻 Python | ⭐ Star
+
+#9 antirez /ds4
+   🔗 https://github.com/antirez/ds4
+   📝 DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
+   💻 C | ⭐ Star
+
+#10 0x4m4 /hexstrike-ai
+   🔗 https://github.com/0x4m4/hexstrike-ai
+   📝 HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, G...
+   💻 Python | ⭐ Star
+
+#11 seemoo-lab /openhaystack
+   🔗 https://github.com/seemoo-lab/openhaystack
+   📝 Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devi...
+   💻 Swift | ⭐ Star
+
+#12 immich-app /immich
+   🔗 https://github.com/immich-app/immich
+   📝 High performance self-hosted photo and video management solution.
+   💻 TypeScript | ⭐ Star
+
+#13 google-gemini /gemini-skills
+   🔗 https://github.com/google-gemini/gemini-skills
+   📝 Skills for the Gemini API, SDK and model/agent interactions
+   💻 Python | ⭐ Star
+
+#14 HKUDS /Vibe-Trading
+   🔗 https://github.com/HKUDS/Vibe-Trading
+   📝 "Vibe-Trading: Your Personal Trading Agent"
+   💻 Python | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
