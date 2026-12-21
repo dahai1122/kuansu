@@ -18781,3 +18781,75 @@
    💻 Python | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-21 04:10:26
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 13 個倉庫:
+
+#1 google /GNM
+   🔗 https://github.com/google/GNM
+   📝 An open ecosystem of parametric human models and perception stacks, starting wit...
+   💻 Python | ⭐ Star
+
+#2 HiveForensics-AI /knolo-core
+   🔗 https://github.com/HiveForensics-AI/knolo-core
+   📝 The open framework AI agents use to share knowledge with one another. Pack knowl...
+   💻 JavaScript | ⭐ Star
+
+#3 Leonxlnx /cinetic
+   🔗 https://github.com/Leonxlnx/cinetic
+   📝 Cinematic launch films and motion design from code, directed by your coding agen...
+   💻 TypeScript | ⭐ Star
+
+#4 ag-ui-protocol /ag-ui
+   🔗 https://github.com/ag-ui-protocol/ag-ui
+   📝 AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applicati...
+   💻 TypeScript | ⭐ Star
+
+#5 1jehuang /jcode
+   🔗 https://github.com/1jehuang/jcode
+   📝 High performance coding agent harness written in Rust, built for heavy multi-age...
+   💻 Rust | ⭐ Star
+
+#6 antirez /ds4
+   🔗 https://github.com/antirez/ds4
+   📝 DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
+   💻 C | ⭐ Star
+
+#7 sickn33 /agentic-awesome-skills
+   🔗 https://github.com/sickn33/agentic-awesome-skills
+   📝 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. A...
+   💻 Python | ⭐ Star
+
+#8 google-research /harness2
+   🔗 https://github.com/google-research/harness2
+   📝 N/A
+   💻 Python | ⭐ Star
+
+#9 SnailSploit /Claude-Red
+   🔗 https://github.com/SnailSploit/Claude-Red
+   📝 claude-red is a curated library of offensive security skills designed for the Cl...
+   💻 Python | ⭐ Star
+
+#10 fastrepl /anarlog
+   🔗 https://github.com/fastrepl/anarlog
+   📝 Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite...
+   💻 Rust | ⭐ Star
+
+#11 immich-app /immich
+   🔗 https://github.com/immich-app/immich
+   📝 High performance self-hosted photo and video management solution.
+   💻 TypeScript | ⭐ Star
+
+#12 openhackai /OpenHack
+   🔗 https://github.com/openhackai/OpenHack
+   📝 The #1 Open Source Pentest Harness
+   💻 TypeScript | ⭐ Star
+
+#13 debpalash /VoiceStudio
+   🔗 https://github.com/debpalash/VoiceStudio
+   📝 VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloni...
+   💻 Python | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
