@@ -18853,3 +18853,90 @@
    💻 Python | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-22 05:42:11
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 16 個倉庫:
+
+#1 sickn33 /agentic-awesome-skills
+   🔗 https://github.com/sickn33/agentic-awesome-skills
+   📝 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. A...
+   💻 Python | ⭐ Star
+
+#2 Leonxlnx /cinetic
+   🔗 https://github.com/Leonxlnx/cinetic
+   📝 Cinematic launch films and motion design from code, directed by your coding agen...
+   💻 TypeScript | ⭐ Star
+
+#3 google /GNM
+   🔗 https://github.com/google/GNM
+   📝 An open ecosystem of parametric human models and perception stacks, starting wit...
+   💻 Python | ⭐ Star
+
+#4 openhackai /OpenHack
+   🔗 https://github.com/openhackai/OpenHack
+   📝 The #1 Open Source Pentest Harness
+   💻 TypeScript | ⭐ Star
+
+#5 debpalash /VoiceStudio
+   🔗 https://github.com/debpalash/VoiceStudio
+   📝 VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloni...
+   💻 Python | ⭐ Star
+
+#6 fastrepl /anarlog
+   🔗 https://github.com/fastrepl/anarlog
+   📝 Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite...
+   💻 Rust | ⭐ Star
+
+#7 HKUDS /Vibe-Trading
+   🔗 https://github.com/HKUDS/Vibe-Trading
+   📝 "Vibe-Trading: Your Personal Trading Agent"
+   💻 Python | ⭐ Star
+
+#8 NVIDIA /garak
+   🔗 https://github.com/NVIDIA/garak
+   📝 the LLM vulnerability scanner
+   💻 Python | ⭐ Star
+
+#9 scenario-labs /skills
+   🔗 https://github.com/scenario-labs/skills
+   📝 Get production-ready images, video, audio, and 3D from any AI agent: skills that...
+   💻 Python | ⭐ Star
+
+#10 affaan-m /ECC
+   🔗 https://github.com/affaan-m/ECC
+   📝 The agent harness performance optimization system. Skills, instincts, memory, se...
+   💻 JavaScript | ⭐ Star
+
+#11 1jehuang /jcode
+   🔗 https://github.com/1jehuang/jcode
+   📝 High performance coding agent harness written in Rust, built for heavy multi-age...
+   💻 Rust | ⭐ Star
+
+#12 HuskerMinion /techo5
+   🔗 https://github.com/HuskerMinion/techo5
+   📝 Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Andr...
+   💻 Go | ⭐ Star
+
+#13 HiveForensics-AI /knolo-core
+   🔗 https://github.com/HiveForensics-AI/knolo-core
+   📝 The open framework AI agents use to share knowledge with one another. Pack knowl...
+   💻 JavaScript | ⭐ Star
+
+#14 deepseek-ai /3FS
+   🔗 https://github.com/deepseek-ai/3FS
+   📝 A high-performance distributed file system designed to address the challenges of...
+   💻 C++ | ⭐ Star
+
+#15 ZhuLinsen /daily_stock_analysis
+   🔗 https://github.com/ZhuLinsen/daily_stock_analysis
+   📝 LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock...
+   💻 Python | ⭐ Star
+
+#16 MengTo /Skills
+   🔗 https://github.com/MengTo/Skills
+   📝 Agent skills for designers and builders using Codex, Claude, Cursor, and other A...
+   💻 HTML | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
