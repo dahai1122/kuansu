@@ -18940,3 +18940,110 @@
    💻 HTML | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-23 04:55:38
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 20 個倉庫:
+
+#1 NVIDIA /NOCA
+   🔗 https://github.com/NVIDIA/NOCA
+   📝 NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, bro...
+   💻 Python | ⭐ Star
+
+#2 google /GNM
+   🔗 https://github.com/google/GNM
+   📝 An open ecosystem of parametric human models and perception stacks, starting wit...
+   💻 Python | ⭐ Star
+
+#3 deepseek-ai /3FS
+   🔗 https://github.com/deepseek-ai/3FS
+   📝 A high-performance distributed file system designed to address the challenges of...
+   💻 C++ | ⭐ Star
+
+#4 google /skills
+   🔗 https://github.com/google/skills
+   📝 Agent Skills for Google products and technologies
+   💻 Python | ⭐ Star
+
+#5 sickn33 /agentic-awesome-skills
+   🔗 https://github.com/sickn33/agentic-awesome-skills
+   📝 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. A...
+   💻 Python | ⭐ Star
+
+#6 HKUDS /Vibe-Trading
+   🔗 https://github.com/HKUDS/Vibe-Trading
+   📝 "Vibe-Trading: Your Personal Trading Agent"
+   💻 Python | ⭐ Star
+
+#7 NVIDIA /garak
+   🔗 https://github.com/NVIDIA/garak
+   📝 the LLM vulnerability scanner
+   💻 Python | ⭐ Star
+
+#8 google-research /harness2
+   🔗 https://github.com/google-research/harness2
+   📝 N/A
+   💻 Python | ⭐ Star
+
+#9 alibaba /open-code-review
+   🔗 https://github.com/alibaba/open-code-review
+   📝 Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c...
+   💻 Go | ⭐ Star
+
+#10 openhackai /OpenHack
+   🔗 https://github.com/openhackai/OpenHack
+   📝 The #1 Open Source Pentest Harness
+   💻 TypeScript | ⭐ Star
+
+#11 MengTo /Skills
+   🔗 https://github.com/MengTo/Skills
+   📝 Agent skills for designers and builders using Codex, Claude, Cursor, and other A...
+   💻 HTML | ⭐ Star
+
+#12 1jehuang /jcode
+   🔗 https://github.com/1jehuang/jcode
+   📝 High performance coding agent harness written in Rust, built for heavy multi-age...
+   💻 Rust | ⭐ Star
+
+#13 twbs /bootstrap
+   🔗 https://github.com/twbs/bootstrap
+   📝 The most popular HTML, CSS, and JavaScript framework for developing responsive, ...
+   💻 JavaScript | ⭐ Star
+
+#14 nextlevelbuilder /ui-ux-pro-max-skill
+   🔗 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+   📝 An AI skill that provides design intelligence for building professional UI/UX ac...
+   💻 Python | ⭐ Star
+
+#15 fastrepl /anarlog
+   🔗 https://github.com/fastrepl/anarlog
+   📝 Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite...
+   💻 Rust | ⭐ Star
+
+#16 earendil-works /pi
+   🔗 https://github.com/earendil-works/pi
+   📝 AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+   💻 TypeScript | ⭐ Star
+
+#17 Jakubantalik /transitions.dev
+   🔗 https://github.com/Jakubantalik/transitions.dev
+   📝 UI motion agent, a library of 43+ crafted transitions, a skill that fits your wo...
+   💻 HTML | ⭐ Star
+
+#18 vitejs /vite
+   🔗 https://github.com/vitejs/vite
+   📝 Next generation frontend tooling. It's fast!
+   💻 TypeScript | ⭐ Star
+
+#19 Leonxlnx /cinetic
+   🔗 https://github.com/Leonxlnx/cinetic
+   📝 Cinematic launch films and motion design from code, directed by your coding agen...
+   💻 TypeScript | ⭐ Star
+
+#20 hacksider /Deep-Live-Cam
+   🔗 https://github.com/hacksider/Deep-Live-Cam
+   📝 real time face swap and one-click video deepfake with only a single image
+   💻 Python | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
