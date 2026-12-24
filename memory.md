@@ -19047,3 +19047,125 @@
    💻 Python | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-24 05:00:35
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 23 個倉庫:
+
+#1 mlflow /mlflow
+   🔗 https://github.com/mlflow/mlflow
+   📝 The open source AI engineering platform for agents, LLMs, and ML models. MLflow ...
+   💻 Python | ⭐ Star
+
+#2 pydantic /pydantic
+   🔗 https://github.com/pydantic/pydantic
+   📝 Data validation using Python type hints
+   💻 Python | ⭐ Star
+
+#3 apache /kafka
+   🔗 https://github.com/apache/kafka
+   📝 Apache Kafka - A distributed event streaming platform
+   💻 Java | ⭐ Star
+
+#4 solidjs /solid
+   🔗 https://github.com/solidjs/solid
+   📝 A declarative, efficient, and flexible JavaScript library for building user inte...
+   💻 TypeScript | ⭐ Star
+
+#5 sveltejs /svelte
+   🔗 https://github.com/sveltejs/svelte
+   📝 web development for the rest of us
+   💻 JavaScript | ⭐ Star
+
+#6 golang /go
+   🔗 https://github.com/golang/go
+   📝 The Go programming language
+   💻 Go | ⭐ Star
+
+#7 dmlc /xgboost
+   🔗 https://github.com/dmlc/xgboost
+   📝 Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library...
+   💻 C++ | ⭐ Star
+
+#8 vllm-project /vllm
+   🔗 https://github.com/vllm-project/vllm
+   📝 A high-throughput and memory-efficient inference and serving engine for LLMs
+   💻 Python | ⭐ Star
+
+#9 n8n-io /n8n
+   🔗 https://github.com/n8n-io/n8n
+   📝 Fair-code workflow automation platform with native AI capabilities. Combine visu...
+   💻 TypeScript | ⭐ Star
+
+#10 electron /electron
+   🔗 https://github.com/electron/electron
+   📝 Build cross-platform desktop apps with JavaScript, HTML, and CSS
+   💻 C++ | ⭐ Star
+
+#11 eslint /eslint
+   🔗 https://github.com/eslint/eslint
+   📝 Find and fix problems in your JavaScript code.
+   💻 JavaScript | ⭐ Star
+
+#12 ruvnet /RuView
+   🔗 https://github.com/ruvnet/RuView
+   📝 π RuView turns commodity WiFi signals into real-time spatial intelligence, vital...
+   💻 Rust | ⭐ Star
+
+#13 gohugoio /hugo
+   🔗 https://github.com/gohugoio/hugo
+   📝 The world’s fastest framework for building websites.
+   💻 Go | ⭐ Star
+
+#14 nextlevelbuilder /ui-ux-pro-max-skill
+   🔗 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+   📝 An AI skill that provides design intelligence for building professional UI/UX ac...
+   💻 Python | ⭐ Star
+
+#15 mongodb /mongo
+   🔗 https://github.com/mongodb/mongo
+   📝 The MongoDB Database
+   💻 C++ | ⭐ Star
+
+#16 keycloak /keycloak
+   🔗 https://github.com/keycloak/keycloak
+   📝 Open Source Identity and Access Management For Modern Applications and Services
+   💻 Java | ⭐ Star
+
+#17 kalil0321 /reverse-api-engineer
+   🔗 https://github.com/kalil0321/reverse-api-engineer
+   📝 Reverse engineer any website into a typed API client. Works with Claude Code, Co...
+   💻 Python | ⭐ Star
+
+#18 NVIDIA /NOCA
+   🔗 https://github.com/NVIDIA/NOCA
+   📝 NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, bro...
+   💻 Python | ⭐ Star
+
+#19 earendil-works /pi
+   🔗 https://github.com/earendil-works/pi
+   📝 AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+   💻 TypeScript | ⭐ Star
+
+#20 appwrite /appwrite
+   🔗 https://github.com/appwrite/appwrite
+   📝 The open-source cloud for agents & devs. Including Auth, Databases, Storage, Fun...
+   💻 TypeScript | ⭐ Star
+
+#21 alibaba /open-code-review
+   🔗 https://github.com/alibaba/open-code-review
+   📝 Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c...
+   💻 Go | ⭐ Star
+
+#22 mrdoob /three.js
+   🔗 https://github.com/mrdoob/three.js
+   📝 JavaScript 3D Library.
+   💻 JavaScript | ⭐ Star
+
+#23 evanw /esbuild
+   🔗 https://github.com/evanw/esbuild
+   📝 An extremely fast bundler for the web
+   💻 Go | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
