@@ -19169,3 +19169,100 @@
    💻 Go | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-25 04:48:47
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 18 個倉庫:
+
+#1 nextlevelbuilder /ui-ux-pro-max-skill
+   🔗 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+   📝 An AI skill that provides design intelligence for building professional UI/UX ac...
+   💻 Python | ⭐ Star
+
+#2 google-gemini /demolab
+   🔗 https://github.com/google-gemini/demolab
+   📝 Skills, prompts, and scripts used to build and reproduce Gemini model demos
+   💻 JavaScript | ⭐ Star
+
+#3 google /skills
+   🔗 https://github.com/google/skills
+   📝 Agent Skills for Google products and technologies
+   💻 Python | ⭐ Star
+
+#4 NVIDIA /NOCA
+   🔗 https://github.com/NVIDIA/NOCA
+   📝 NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, bro...
+   💻 Python | ⭐ Star
+
+#5 earendil-works /pi
+   🔗 https://github.com/earendil-works/pi
+   📝 AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+   💻 TypeScript | ⭐ Star
+
+#6 stablyai /orca
+   🔗 https://github.com/stablyai/orca
+   📝 Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, ...
+   💻 TypeScript | ⭐ Star
+
+#7 kalil0321 /reverse-api-engineer
+   🔗 https://github.com/kalil0321/reverse-api-engineer
+   📝 Reverse engineer any website into a typed API client. Works with Claude Code, Co...
+   💻 Python | ⭐ Star
+
+#8 f /prompts.chat
+   🔗 https://github.com/f/prompts.chat
+   📝 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co...
+   💻 MDX | ⭐ Star
+
+#9 hacksider /Deep-Live-Cam
+   🔗 https://github.com/hacksider/Deep-Live-Cam
+   📝 real time face swap and one-click video deepfake with only a single image
+   💻 Python | ⭐ Star
+
+#10 alibaba /open-code-review
+   🔗 https://github.com/alibaba/open-code-review
+   📝 Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c...
+   💻 Go | ⭐ Star
+
+#11 BerriAI /litellm
+   🔗 https://github.com/BerriAI/litellm
+   📝 The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in...
+   💻 Python | ⭐ Star
+
+#12 fastrepl /anarlog
+   🔗 https://github.com/fastrepl/anarlog
+   📝 Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite...
+   💻 Rust | ⭐ Star
+
+#13 anthropics /skills
+   🔗 https://github.com/anthropics/skills
+   📝 Public repository for Agent Skills
+   💻 Python | ⭐ Star
+
+#14 pingdotgg /t3code
+   🔗 https://github.com/pingdotgg/t3code
+   📝 The best way to control Claude Code, Codex and more from any computer or phone
+   💻 TypeScript | ⭐ Star
+
+#15 anthropics /sandbox-runtime
+   🔗 https://github.com/anthropics/sandbox-runtime
+   📝 A lightweight sandboxing tool for enforcing filesystem and network restrictions ...
+   💻 TypeScript | ⭐ Star
+
+#16 pydantic /monty
+   🔗 https://github.com/pydantic/monty
+   📝 A secure Python sandbox, written in Rust, for code written by AI.
+   💻 Rust | ⭐ Star
+
+#17 Thysrael /Horizon
+   🔗 https://github.com/Thysrael/Horizon
+   📝 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese...
+   💻 Python | ⭐ Star
+
+#18 x119 /OpenIHU
+   🔗 https://github.com/x119/OpenIHU
+   📝 Take control of your Volvo.
+   💻 Python | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
