@@ -19266,3 +19266,85 @@
    💻 Python | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-26 04:45:20
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 15 個倉庫:
+
+#1 Thysrael /Horizon
+   🔗 https://github.com/Thysrael/Horizon
+   📝 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese...
+   💻 Python | ⭐ Star
+
+#2 ccch1mneyyy /dsh-Go
+   🔗 https://github.com/ccch1mneyyy/dsh-Go
+   📝 dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电...
+   💻 Dart | ⭐ Star
+
+#3 google-gemini /demolab
+   🔗 https://github.com/google-gemini/demolab
+   📝 Skills, prompts, and scripts used to build and reproduce Gemini model demos
+   💻 JavaScript | ⭐ Star
+
+#4 alibaba /open-code-review
+   🔗 https://github.com/alibaba/open-code-review
+   📝 Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c...
+   💻 Go | ⭐ Star
+
+#5 mlflow /mlflow
+   🔗 https://github.com/mlflow/mlflow
+   📝 The open source AI engineering platform for agents, LLMs, and ML models. MLflow ...
+   💻 Python | ⭐ Star
+
+#6 nextlevelbuilder /ui-ux-pro-max-skill
+   🔗 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+   📝 An AI skill that provides design intelligence for building professional UI/UX ac...
+   💻 Python | ⭐ Star
+
+#7 kalil0321 /reverse-api-engineer
+   🔗 https://github.com/kalil0321/reverse-api-engineer
+   📝 Reverse engineer any website into a typed API client. Works with Claude Code, Co...
+   💻 Python | ⭐ Star
+
+#8 Gamer92000 /echo-dot-assist
+   🔗 https://github.com/Gamer92000/echo-dot-assist
+   📝 Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voi...
+   💻 C | ⭐ Star
+
+#9 ccch1mneyyy /dsh-TUI
+   🔗 https://github.com/ccch1mneyyy/dsh-TUI
+   📝 DSH's officially top-recommended TUI plugin — high performance, low overhead, cu...
+   💻 TypeScript | ⭐ Star
+
+#10 pydantic /monty
+   🔗 https://github.com/pydantic/monty
+   📝 A secure Python sandbox, written in Rust, for code written by AI.
+   💻 Rust | ⭐ Star
+
+#11 armanlife /arman-vpn-client
+   🔗 https://github.com/armanlife/arman-vpn-client
+   📝 Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with...
+   💻 Go | ⭐ Star
+
+#12 thesysdev /openui
+   🔗 https://github.com/thesysdev/openui
+   📝 The Open Standard for Generative UI
+   💻 TypeScript | ⭐ Star
+
+#13 BerriAI /litellm
+   🔗 https://github.com/BerriAI/litellm
+   📝 The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in...
+   💻 Python | ⭐ Star
+
+#14 0x0funky /agent-sprite-forge
+   🔗 https://github.com/0x0funky/agent-sprite-forge
+   📝 Agent skills that turn a request into 2D game art: characters, moves, maps, and ...
+   💻 Python | ⭐ Star
+
+#15 pingdotgg /t3code
+   🔗 https://github.com/pingdotgg/t3code
+   📝 The best way to control Claude Code, Codex and more from any computer or phone
+   💻 TypeScript | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
