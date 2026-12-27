@@ -19348,3 +19348,85 @@
    💻 TypeScript | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-27 04:32:25
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 15 個倉庫:
+
+#1 Thysrael /Horizon
+   🔗 https://github.com/Thysrael/Horizon
+   📝 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese...
+   💻 Python | ⭐ Star
+
+#2 0x0funky /agent-sprite-forge
+   🔗 https://github.com/0x0funky/agent-sprite-forge
+   📝 Agent skills that turn a request into 2D game art: characters, moves, maps, and ...
+   💻 Python | ⭐ Star
+
+#3 nextlevelbuilder /ui-ux-pro-max-skill
+   🔗 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+   📝 An AI skill that provides design intelligence for building professional UI/UX ac...
+   💻 Python | ⭐ Star
+
+#4 google /or-tools
+   🔗 https://github.com/google/or-tools
+   📝 Google's Operations Research tools:
+   💻 C++ | ⭐ Star
+
+#5 kalil0321 /reverse-api-engineer
+   🔗 https://github.com/kalil0321/reverse-api-engineer
+   📝 Reverse engineer any website into a typed API client. Works with Claude Code, Co...
+   💻 Python | ⭐ Star
+
+#6 anthropics /claude-code-action
+   🔗 https://github.com/anthropics/claude-code-action
+   📝 N/A
+   💻 TypeScript | ⭐ Star
+
+#7 thesysdev /openui
+   🔗 https://github.com/thesysdev/openui
+   📝 The Open Standard for Generative UI
+   💻 TypeScript | ⭐ Star
+
+#8 alibaba /open-code-review
+   🔗 https://github.com/alibaba/open-code-review
+   📝 Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c...
+   💻 Go | ⭐ Star
+
+#9 google-gemini /demolab
+   🔗 https://github.com/google-gemini/demolab
+   📝 Skills, prompts, and scripts used to build and reproduce Gemini model demos
+   💻 JavaScript | ⭐ Star
+
+#10 future-agi /future-agi
+   🔗 https://github.com/future-agi/future-agi
+   📝 Open-source, end-to-end platform for evaluating, observing, and improving LLM an...
+   💻 Python | ⭐ Star
+
+#11 sergebulaev /linkedin-skills
+   🔗 https://github.com/sergebulaev/linkedin-skills
+   📝 Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sou...
+   💻 Python | ⭐ Star
+
+#12 meta /astryx
+   🔗 https://github.com/meta/astryx
+   📝 An open source design system that's fully customizable and agent ready
+   💻 TypeScript | ⭐ Star
+
+#13 RxinnotRstar /Rxinns-video-museum
+   🔗 https://github.com/RxinnotRstar/Rxinns-video-museum
+   📝 收录某些奇怪的视频。
+   💻 JavaScript | ⭐ Star
+
+#14 opendatalab /MinerU
+   🔗 https://github.com/opendatalab/MinerU
+   📝 Transforms complex documents like PDFs and Office docs into LLM-ready markdown/J...
+   💻 Python | ⭐ Star
+
+#15 agegr /pi-web
+   🔗 https://github.com/agegr/pi-web
+   📝 Web UI for the pi coding agent
+   💻 TypeScript | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
