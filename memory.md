@@ -19430,3 +19430,75 @@
    💻 TypeScript | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-28 04:56:58
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 13 個倉庫:
+
+#1 Thysrael /Horizon
+   🔗 https://github.com/Thysrael/Horizon
+   📝 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese...
+   💻 Python | ⭐ Star
+
+#2 0x0funky /agent-sprite-forge
+   🔗 https://github.com/0x0funky/agent-sprite-forge
+   📝 Agent skills that turn a request into 2D game art: characters, moves, maps, and ...
+   💻 Python | ⭐ Star
+
+#3 Panniantong /Agent-Reach
+   🔗 https://github.com/Panniantong/Agent-Reach
+   📝 Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddi...
+   💻 Python | ⭐ Star
+
+#4 sergebulaev /linkedin-skills
+   🔗 https://github.com/sergebulaev/linkedin-skills
+   📝 Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sou...
+   💻 Python | ⭐ Star
+
+#5 google /or-tools
+   🔗 https://github.com/google/or-tools
+   📝 Google's Operations Research tools:
+   💻 C++ | ⭐ Star
+
+#6 opendatalab /MinerU
+   🔗 https://github.com/opendatalab/MinerU
+   📝 Transforms complex documents like PDFs and Office docs into LLM-ready markdown/J...
+   💻 Python | ⭐ Star
+
+#7 google-gemini /demolab
+   🔗 https://github.com/google-gemini/demolab
+   📝 Skills, prompts, and scripts used to build and reproduce Gemini model demos
+   💻 JavaScript | ⭐ Star
+
+#8 openai /whisper
+   🔗 https://github.com/openai/whisper
+   📝 Robust Speech Recognition via Large-Scale Weak Supervision
+   💻 Python | ⭐ Star
+
+#9 yushui2022 /Moltskin-Browser
+   🔗 https://github.com/yushui2022/Moltskin-Browser
+   📝 Open-source anti-detect fingerprint browser built on patched Chromium — isolated...
+   💻 Python | ⭐ Star
+
+#10 HeyPuter /everything
+   🔗 https://github.com/HeyPuter/everything
+   📝 We're rebuilding and open-sourcing the world’s software from scratch.
+   💻 JavaScript | ⭐ Star
+
+#11 agegr /pi-web
+   🔗 https://github.com/agegr/pi-web
+   📝 Web UI for the pi coding agent
+   💻 TypeScript | ⭐ Star
+
+#12 lusor-ai /lusor
+   🔗 https://github.com/lusor-ai/lusor
+   📝 Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at ...
+   💻 TypeScript | ⭐ Star
+
+#13 NVIDIA /warp
+   🔗 https://github.com/NVIDIA/warp
+   📝 A Python framework for GPU-accelerated simulation, robotics, and machine learnin...
+   💻 Python | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
