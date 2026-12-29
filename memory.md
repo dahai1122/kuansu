@@ -19502,3 +19502,65 @@
    💻 Python | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-29 06:02:58
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 11 個倉庫:
+
+#1 0x0funky /agent-sprite-forge
+   🔗 https://github.com/0x0funky/agent-sprite-forge
+   📝 Agent skills that turn a request into 2D game art: characters, moves, maps, and ...
+   💻 Python | ⭐ Star
+
+#2 Thysrael /Horizon
+   🔗 https://github.com/Thysrael/Horizon
+   📝 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
+   💻 Python | ⭐ Star
+
+#3 thisnick /agent-wechat
+   🔗 https://github.com/thisnick/agent-wechat
+   📝 Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenCla...
+   💻 Rust | ⭐ Star
+
+#4 BitterSecurity /Decepticon
+   🔗 https://github.com/BitterSecurity/Decepticon
+   📝 Autonomous Hacking Agent for Red Team
+   💻 Python | ⭐ Star
+
+#5 NVIDIA /warp
+   🔗 https://github.com/NVIDIA/warp
+   📝 A Python framework for GPU-accelerated simulation, robotics, and machine learnin...
+   💻 Python | ⭐ Star
+
+#6 lusor-ai /lusor
+   🔗 https://github.com/lusor-ai/lusor
+   📝 Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at ...
+   💻 TypeScript | ⭐ Star
+
+#7 google /or-tools
+   🔗 https://github.com/google/or-tools
+   📝 Google's Operations Research tools:
+   💻 C++ | ⭐ Star
+
+#8 yushui2022 /Moltskin-Browser
+   🔗 https://github.com/yushui2022/Moltskin-Browser
+   📝 Open-source anti-detect fingerprint browser built on patched Chromium — isolated...
+   💻 Python | ⭐ Star
+
+#9 Panniantong /Agent-Reach
+   🔗 https://github.com/Panniantong/Agent-Reach
+   📝 Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddi...
+   💻 Python | ⭐ Star
+
+#10 opendatalab /MinerU
+   🔗 https://github.com/opendatalab/MinerU
+   📝 Transforms complex documents like PDFs and Office docs into LLM-ready markdown/J...
+   💻 Python | ⭐ Star
+
+#11 sergebulaev /linkedin-skills
+   🔗 https://github.com/sergebulaev/linkedin-skills
+   📝 Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sou...
+   💻 Python | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
