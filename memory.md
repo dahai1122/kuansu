@@ -19626,3 +19626,90 @@
    💻 Python | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2026-12-31 05:10:54
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 16 個倉庫:
+
+#1 cursor /plugins
+   🔗 https://github.com/cursor/plugins
+   📝 Cursor plugin specification and official plugins
+   💻 TypeScript | ⭐ Star
+
+#2 0x0funky /agent-sprite-forge
+   🔗 https://github.com/0x0funky/agent-sprite-forge
+   📝 Agent skills that turn a request into 2D game art: characters, moves, maps, and ...
+   💻 Python | ⭐ Star
+
+#3 mattpocock /skills
+   🔗 https://github.com/mattpocock/skills
+   📝 Skills for Real Engineers. Straight from my .agents directory.
+   💻 Shell | ⭐ Star
+
+#4 OpenBMB /VoxCPM
+   🔗 https://github.com/OpenBMB/VoxCPM
+   📝 VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice D...
+   💻 Python | ⭐ Star
+
+#5 pbakaus /impeccable
+   🔗 https://github.com/pbakaus/impeccable
+   📝 The design vocabulary for your coding agent. Steer with polish and bolder, revie...
+   💻 Rust | ⭐ Star
+
+#6 BitterSecurity /Decepticon
+   🔗 https://github.com/BitterSecurity/Decepticon
+   📝 Autonomous Hacking Agent for Red Team
+   💻 Python | ⭐ Star
+
+#7 infiniflow /ragflow
+   🔗 https://github.com/infiniflow/ragflow
+   📝 RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engi...
+   💻 Go | ⭐ Star
+
+#8 thisnick /agent-wechat
+   🔗 https://github.com/thisnick/agent-wechat
+   📝 Paused. Updates: thisnick.me/updates
+   💻 HTML | ⭐ Star
+
+#9 coreyhaines31 /marketingskills
+   🔗 https://github.com/coreyhaines31/marketingskills
+   📝 Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics...
+   💻 JavaScript | ⭐ Star
+
+#10 opendatalab /MinerU
+   🔗 https://github.com/opendatalab/MinerU
+   📝 Transforms complex documents like PDFs and Office docs into LLM-ready markdown/J...
+   💻 Python | ⭐ Star
+
+#11 firecrawl /firecrawl
+   🔗 https://github.com/firecrawl/firecrawl
+   📝 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec...
+   💻 TypeScript | ⭐ Star
+
+#12 obra /superpowers
+   🔗 https://github.com/obra/superpowers
+   📝 An agentic skills framework & software development methodology that works.
+   💻 Shell | ⭐ Star
+
+#13 physicsdolphin /nv-uefi-unlocker
+   🔗 https://github.com/physicsdolphin/nv-uefi-unlocker
+   📝 UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux H...
+   💻 Rust | ⭐ Star
+
+#14 yushui2022 /Moltskin-Browser
+   🔗 https://github.com/yushui2022/Moltskin-Browser
+   📝 Open-source anti-detect fingerprint browser built on patched Chromium — isolated...
+   💻 Python | ⭐ Star
+
+#15 NousResearch /hermes-agent
+   🔗 https://github.com/NousResearch/hermes-agent
+   📝 The agent that grows with you
+   💻 Python | ⭐ Star
+
+#16 togg53192-cmd /jailbreaks
+   🔗 https://github.com/togg53192-cmd/jailbreaks
+   📝 LIST OF ALL MY JAILBREAKS
+   💻 N/A | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
