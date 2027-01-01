@@ -19713,3 +19713,65 @@
    💻 N/A | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2027-01-01 05:35:02
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 11 個倉庫:
+
+#1 0x0funky /agent-sprite-forge
+   🔗 https://github.com/0x0funky/agent-sprite-forge
+   📝 Agent skills that turn a request into 2D game art: characters, moves, maps, and ...
+   💻 Python | ⭐ Star
+
+#2 mattpocock /skills
+   🔗 https://github.com/mattpocock/skills
+   📝 Skills for Real Engineers. Straight from my .agents directory.
+   💻 Shell | ⭐ Star
+
+#3 KeygraphHQ /shannon
+   🔗 https://github.com/KeygraphHQ/shannon
+   📝 Shannon is an AI pentester for web applications and APIs. It analyzes your sourc...
+   💻 TypeScript | ⭐ Star
+
+#4 opendatalab /MinerU
+   🔗 https://github.com/opendatalab/MinerU
+   📝 Transforms complex documents like PDFs and Office docs into LLM-ready markdown/J...
+   💻 Python | ⭐ Star
+
+#5 soxoj /maigret
+   🔗 https://github.com/soxoj/maigret
+   📝 🕵️‍♂️ Collect a dossier on a person by username from 30K websites
+   💻 Python | ⭐ Star
+
+#6 firecrawl /firecrawl
+   🔗 https://github.com/firecrawl/firecrawl
+   📝 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec...
+   💻 TypeScript | ⭐ Star
+
+#7 shinyobjectz /raea
+   🔗 https://github.com/shinyobjectz/raea
+   📝 Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D a...
+   💻 TypeScript | ⭐ Star
+
+#8 hatchet-dev /hatchet
+   🔗 https://github.com/hatchet-dev/hatchet
+   📝 🪓 An orchestration engine for background tasks, AI agents, and durable workflows
+   💻 Go | ⭐ Star
+
+#9 bytedance /deer-flow
+   🔗 https://github.com/bytedance/deer-flow
+   📝 An open-source long-horizon SuperAgent harness that researches, codes, and creat...
+   💻 Python | ⭐ Star
+
+#10 physicsdolphin /nv-uefi-unlocker
+   🔗 https://github.com/physicsdolphin/nv-uefi-unlocker
+   📝 UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux H...
+   💻 Rust | ⭐ Star
+
+#11 OpenBMB /MiniCPM-o
+   🔗 https://github.com/OpenBMB/MiniCPM-o
+   📝 See, listen, and speak while thinking and acting.
+   💻 Python | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
