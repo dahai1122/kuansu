@@ -19775,3 +19775,85 @@
    💻 Python | ⭐ Star
 
 ✅ 數據已保存到 trending_data.json
+🚀 GitHub Trending Fetcher
+📅 時間: 2027-01-02 04:59:06
+--------------------------------------------------------------------------------
+
+✅ 成功獲取 15 個倉庫:
+
+#1 physicsdolphin /nv-uefi-unlocker
+   🔗 https://github.com/physicsdolphin/nv-uefi-unlocker
+   📝 UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux H...
+   💻 Rust | ⭐ Star
+
+#2 mattpocock /skills
+   🔗 https://github.com/mattpocock/skills
+   📝 Skills for Real Engineers. Straight from my .agents directory.
+   💻 Shell | ⭐ Star
+
+#3 firecrawl /firecrawl
+   🔗 https://github.com/firecrawl/firecrawl
+   📝 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec...
+   💻 TypeScript | ⭐ Star
+
+#4 t8y2 /motty
+   🔗 https://github.com/t8y2/motty
+   📝 SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window —...
+   💻 Go | ⭐ Star
+
+#5 AlexsJones /llmfit
+   🔗 https://github.com/AlexsJones/llmfit
+   📝 Hundreds of models & providers. One command to find what runs on your hardware.
+   💻 Rust | ⭐ Star
+
+#6 OpenBMB /MiniCPM-o
+   🔗 https://github.com/OpenBMB/MiniCPM-o
+   📝 See, listen, and speak while thinking and acting.
+   💻 Python | ⭐ Star
+
+#7 KeygraphHQ /shannon
+   🔗 https://github.com/KeygraphHQ/shannon
+   📝 Shannon is an AI pentester for web applications and APIs. It analyzes your sourc...
+   💻 TypeScript | ⭐ Star
+
+#8 soxoj /maigret
+   🔗 https://github.com/soxoj/maigret
+   📝 🕵️‍♂️ Collect a dossier on a person by username from 30K websites
+   💻 Python | ⭐ Star
+
+#9 google /osv-scanner
+   🔗 https://github.com/google/osv-scanner
+   📝 Vulnerability scanner written in Go which uses the data provided byhttps://osv.d...
+   💻 Go | ⭐ Star
+
+#10 LadybirdBrowser /ladybird
+   🔗 https://github.com/LadybirdBrowser/ladybird
+   📝 Truly independent web browser
+   💻 Rust | ⭐ Star
+
+#11 unslothai /unsloth
+   🔗 https://github.com/unslothai/unsloth
+   📝 Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, Deep...
+   💻 Python | ⭐ Star
+
+#12 huggingface /speech-to-speech
+   🔗 https://github.com/huggingface/speech-to-speech
+   📝 Build voice agents with open-source models
+   💻 Python | ⭐ Star
+
+#13 hatchet-dev /hatchet
+   🔗 https://github.com/hatchet-dev/hatchet
+   📝 🪓 An orchestration engine for background tasks, AI agents, and durable workflows
+   💻 Go | ⭐ Star
+
+#14 NVIDIA /SkillEvaluator
+   🔗 https://github.com/NVIDIA/SkillEvaluator
+   📝 Multi-tier framework for evaluating AI agent skills and plugins with quality gat...
+   💻 Python | ⭐ Star
+
+#15 DavidHDev /react-bits
+   🔗 https://github.com/DavidHDev/react-bits
+   📝 The largest open-source library of animated, interactive, and customizable React...
+   💻 JavaScript | ⭐ Star
+
+✅ 數據已保存到 trending_data.json
